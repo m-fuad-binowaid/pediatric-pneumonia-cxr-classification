@@ -1,0 +1,54 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments & env secrets
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter / Colab temporary checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Raw datasets & large binary archives (reconstruct via 01_Data_Prep_and_Split.ipynb)
+*.zip
+*.tar.gz
+*.rar
+chest_xray/
+MASTER_DATASET/
+SPLIT_DATASET/
+EXP_SPLIT_DATASET/
+EXP3_FAIR_DATASET/
+raw_data/
+kaggle_cache/
+
+# Model checkpoints & large cached feature/probability arrays
+*.keras
+*.h5
+*.hdf5
+*.weights.h5
+*.joblib
+*.pkl
+*.pickle
+*.npz
+*.npy
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Office temp locks & OS clutter
+~$*.docx
+~$*.pptx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+desktop.ini

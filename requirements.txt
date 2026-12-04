@@ -1,0 +1,21 @@
+# Core Scientific & Tabular Computing
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+joblib>=1.3.0
+
+# Deep Learning & Vision Transformer Backbones
+tensorflow>=2.17.0
+keras>=3.0.0
+keras-hub>=0.14.0
+
+# Image Processing & Visualization
+pillow>=10.0.0
+matplotlib>=3.8.0
+tqdm>=4.66.0
+
+# Dataset Acquisition & Notebooks
+kagglehub>=0.3.0
+jupyter>=1.0.0
+nbformat>=5.9.0

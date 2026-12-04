@@ -1,0 +1,7 @@
+Experiment,Test Samples,Accuracy,Macro F1,Macro AUC,VIRUS Recall,Sick -> NORMAL
+Baseline Test (Untouched 874),874,80.43%,0.7985,0.9227,64.13%,9/637
+Exp 1A: Saved Model -> Aug Test (1242),1242,84.54%,0.8454,0.9557,77.05%,24/828
+Exp 1B: Retrained (Aug Val) -> Real Test (874),874,81.58%,0.8062,0.9228,64.57%,16/637
+Exp 1B: Retrained (Aug Val) -> Aug Test (1242),1242,85.59%,0.8555,0.9561,77.78%,29/828
+Exp 2A: 5-View TTA Equal Avg (Real 874),874,49.66%,0.4712,0.9061,93.72%,28/637
+Exp 2B: 5-View TTA Weighted 2x (Real 874),874,49.77%,0.4724,0.9116,94.17%,27/637

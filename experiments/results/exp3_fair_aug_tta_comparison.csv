@@ -1,0 +1,6 @@
+Method,Accuracy,Macro F1,Macro AUC,VIRUS Recall,Sick -> NORMAL
+Old Biased Train -> Single View,80.43%,0.7985,0.9227,64.13%,9/637
+Old Biased Train -> 5-View TTA (Collapsed!),49.77%,0.4724,0.9116,94.17%,27/637
+Exp 3: Fair All-3 Aug (Single View),80.78%,0.7974,0.9209,62.33%,25/637
+Exp 3: Fair All-3 Aug + 5-View TTA (Equal),80.66%,0.7979,0.9253,61.88%,18/637
+Exp 3: Fair All-3 Aug + 5-View TTA (Weighted 2x),81.12%,0.8023,0.9255,62.78%,19/637
